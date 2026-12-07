@@ -1,0 +1,5 @@
+le dossier de travail contient mais fichier en cour d'edition. la zonne de repparation  (git add) contien ce que je prevoir d'enregistre l'historique(git commit)les instantanee valide .
+mais git statutbmontre l'etat des fichier: avant git add ils sont "untacked"ou modifier apres ils sont "pres a aitre commite"
+le message explique ce que il y a a changer pour retrouver facilement une version dans l'hitorique et aider les autres 
+git est un logicielle local de gestion version git hub est  un site web qui heberge les depot git en ligne pour sauvegarder et heberger
+ 
